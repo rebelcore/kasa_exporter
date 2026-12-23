@@ -58,7 +58,7 @@ installed, so install it with `go install`:
 git clone https://github.com/rebelcore/kasa_exporter.git
 cd kasa_exporter
 git checkout v1.2.3
-GOBIN="$(go env GOPATH)/bin" go install github.com/prometheus/promu@v0.20.0
+GOBIN="$(go env GOPATH)/bin" go install github.com/prometheus/promu@v0.21.0
 export SOURCE_DATE_EPOCH="$(git log -1 --format=%ct)"
 "$(go env GOPATH)/bin/promu" crossbuild --env "SOURCE_DATE_EPOCH=${SOURCE_DATE_EPOCH}" -p linux/amd64
 sha256sum .build/linux-amd64/kasa_exporter
